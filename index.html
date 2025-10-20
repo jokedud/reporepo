@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online Version</title>
+  <meta name="description" content="A simple online version you can use directly in your browser." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Online Version</h1>
+    <p class="subtitle">Use this directly in your browser – no installs required.</p>
+  </header>
+
+  <main class="container">
+    <section class="card" id="quick-demo">
+      <h2>Interactive Demo</h2>
+      <p>This is a simple, client‑only web app scaffold. Try the interactive widgets below.</p>
+
+      <div class="widget-grid">
+        <div class="widget">
+          <h3>Counter</h3>
+          <div class="counter">
+            <button id="dec" aria-label="decrement">−</button>
+            <output id="count" aria-live="polite">0</output>
+            <button id="inc" aria-label="increment">+</button>
+          </div>
+        </div>
+
+        <div class="widget">
+          <h3>Text Transformer</h3>
+          <label for="text-input" class="sr-only">Input text</label>
+          <textarea id="text-input" rows="5" placeholder="Type something..."></textarea>
+          <div class="transform-actions">
+            <button data-action="upper">UPPERCASE</button>
+            <button data-action="lower">lowercase</button>
+            <button data-action="title">Title Case</button>
+            <button data-action="clear" class="secondary">Clear</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="about">
+      <h2>About</h2>
+      <p>
+        This page is a lightweight, static web app template intended to satisfy the request
+        for an online version that runs entirely in the browser. It requires no server
+        code or external dependencies and can be opened locally as <code>index.html</code>
+        or hosted on any static hosting service.
+      </p>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>Built as a static, browser-ready app.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
