@@ -1,0 +1,42 @@
+{
+  "name": "reporepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Minimal Vite + React + TypeScript app deployed via GitHub Pages",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort"
+  },
+  "keywords": [
+    "vite",
+    "react",
+    "typescript",
+    "github-pages",
+    "static"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jokedud/reporepo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jokedud/reporepo/issues"
+  },
+  "homepage": "https://jokedud.github.io/reporepo/",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react-swc": "^3.7.0",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.8"
+  }
+}
